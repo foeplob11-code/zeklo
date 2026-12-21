@@ -1,20 +1,20 @@
 {
-  "serial": 1797833176,
+  "serial": 1797834134,
   "client": {
-    "version": "0.2.0",
+    "version": "0.2.1",
     "page": "https://foeplob11-code.github.io/zeklo/#download",
     "files": {
       "macos": {
-        "version": "0.2.0",
-        "file": "https://github.com/foeplob11-code/zeklo/releases/download/files/ZEKLO-0.2.0.pkg",
-        "size": 10078803,
-        "sha256": "6d0268b36716d15b35dc1924c83df15f76bafc843f1ee1eca8350721a8fbed18"
+        "version": "0.2.1",
+        "file": "https://github.com/foeplob11-code/zeklo/releases/download/files/ZEKLO-0.2.1.pkg",
+        "size": 10085057,
+        "sha256": "dd7566938a8081b71409099fe6799f710a9fdee42abeb909376ae3e7f1854898"
       },
       "windows-x64": {
-        "version": "0.2.0",
-        "file": "https://github.com/foeplob11-code/zeklo/releases/download/files/ZEKLO-Setup-0.2.0.exe",
-        "size": 11745280,
-        "sha256": "5cc2ff34c87cb3163a1104c08452ba75ee3725674f357ec5aa09618d4c9171f5"
+        "version": "0.2.1",
+        "file": "https://github.com/foeplob11-code/zeklo/releases/download/files/ZEKLO-Setup-0.2.1.exe",
+        "size": 11755008,
+        "sha256": "36a9de7218e58c0284d152680dba8cf3d4b59e10c8692760af14387677c3560a"
       }
     }
   },
@@ -66,6 +66,13 @@
           "size": 47492843,
           "sha256": "1f5c12ccdba44aa3bedae07732d905727edd354a5ed4af2436fb1844ea4b22d5",
           "run": "HEKVO.app/Contents/MacOS/hekvo"
+        },
+        "windows-x64": {
+          "version": "0.2.1",
+          "file": "https://github.com/foeplob11-code/zeklo/releases/download/files/hekvo-0.2.1-windows-x64.zip",
+          "size": 23705278,
+          "sha256": "b12414493158c948108420c0e03f0a684a203c63d688ab26698b0ec399eadede",
+          "run": "hekvo.exe"
         }
       }
     },
@@ -100,6 +107,13 @@
           "size": 45263727,
           "sha256": "e04f50a03a4ad05261bef8ebe367971ef4608e081b864cfe821ad152a57328cc",
           "run": "ORMELDA.app/Contents/MacOS/ormelda"
+        },
+        "windows-x64": {
+          "version": "0.1.0",
+          "file": "https://github.com/foeplob11-code/zeklo/releases/download/files/ormelda-0.1.0-windows-x64.zip",
+          "size": 22395698,
+          "sha256": "359bdc659a9623207ca65ed9a70e6d18b49d25bff7ff1c6a8441b59c8a562e80",
+          "run": "ormelda.exe"
         }
       }
     }
