@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self'; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="light dark">
+<title>ZEKLO</title>
+<meta name="description" content="직접 만든 게임을 무료로 나눠 주는 곳. ZEKLO 런처로 받고, 업데이트하고, 바로 실행하세요.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script src="site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main" data-t="skip">본문으로 건너뛰기</a>
+
+<header class="bar">
+  <div class="bar-in">
+    <a class="logo" href="#top" data-t-label="home" aria-label="ZEKLO 처음으로">
+      <svg viewBox="0 0 496 100" width="124" height="25" aria-hidden="true" focusable="false"><path fill="currentColor" fill-rule="evenodd" d="M0 0H100V38L56 66L100 76V100H0V62L44 34L0 24ZM109 0H193V20L147 31L193 42V58L147 69L193 80V100H109ZM202 0H240L249 34L260 0H298L274 50L298 100H260L249 66L240 100H202ZM307 0H347V66L387 72V100H307ZM396 0H496V100H396ZM432 27L468 50L432 73Z"/></svg>
+    </a>
+    <nav class="nav" data-t-label="nav" aria-label="사이트 안내">
+      <a href="#games" data-t="nav_games">게임</a>
+      <a href="#launcher" data-t="nav_launcher">런처</a>
+      <a href="#safety" data-t="nav_safety">안전</a>
+      <a href="#faq" data-t="nav_faq">질문</a>
+    </nav>
+    <button class="lang" type="button" data-lang-switch lang="en" aria-label="Switch to English">EN</button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="hero-text">
+      <h1 id="hero-title" data-t="hero_title">만든 게임을<br>그냥 나눠 줍니다.</h1>
+      <p class="hero-lead" data-t="hero_lead">ZEKLO를 깔면 게임을 받고, 업데이트하고, 바로 켤 수 있어요. 돈 낼 일도, 광고도, 가입도 없습니다.</p>
+      <div class="hero-get">
+        <a class="btn btn-main" href="#download" data-hero-get data-t="get_launcher">ZEKLO 받기</a>
+        <p class="hero-meta" data-hero-meta></p>
+      </div>
+    </div>
+    <div class="slices" data-slices></div>
+  </section>
+
+  <section class="games" id="games" aria-labelledby="games-title">
+    <div class="in">
+      <h2 id="games-title" data-t="games_title">게임</h2>
+      <p class="games-count" data-games-count></p>
+      <p class="status" data-games-status role="status" data-t="loading">목록을 불러오는 중이에요.</p>
+      <div class="game-list" data-games></div>
+    </div>
+  </section>
+
+  <section class="launcher" id="launcher" aria-labelledby="launcher-title">
+    <div class="in launcher-in">
+      <div class="launcher-text">
+        <h2 id="launcher-title" data-t="launcher_title">ZEKLO가 하는 일</h2>
+        <ul class="ticks">
+          <li data-t="does_1">받다가 끊겨도 이어서 받아요.</li>
+          <li data-t="does_2">새 버전이 나오면 알아서 업데이트해요. 게임을 하는 동안에는 끝날 때까지 기다려요.</li>
+          <li data-t="does_3">받은 파일이 망가지지 않았는지 언제든 검사할 수 있어요.</li>
+          <li data-t="does_4">게임마다 플레이 시간과 바뀐 내용을 보여 줘요.</li>
+          <li data-t="does_5">게임을 지워도 세이브는 남아요.</li>
+        </ul>
+      </div>
+      <figure class="shot">
+        <img src="shots/launcher.png" width="1600" height="1000" loading="lazy" decoding="async" data-t-alt="shot_alt" alt="ZEKLO 런처 화면. 위에 노란 띠가 있고, 가운데에 게임 그림이 비스듬한 판으로 나뉘어 있고, 아래에 게임 이름과 설치 버튼이 있다.">
+      </figure>
+      <div class="downloads" id="download" tabindex="-1" aria-labelledby="download-title">
+        <h3 id="download-title" data-t="download_title">내려받기</h3>
+        <div class="dl-list" data-downloads></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="safety" id="safety" aria-labelledby="safety-title">
+    <div class="in safety-in">
+      <div class="safety-head">
+        <h2 id="safety-title" data-t="safety_title">받는 파일은 이렇게 확인해요</h2>
+        <p data-t="safety_lead">파일을 올려 둔 서버가 누군가에게 뚫리더라도 가짜 게임이 깔리지 않게 만들었어요.</p>
+      </div>
+      <dl class="checks">
+        <div>
+          <dt data-t="check_1">서명된 목록</dt>
+          <dd data-t="check_1_text">게임 목록에는 ZEKLO만 가진 열쇠로 서명이 붙어 있어요. 서명이 맞지 않거나 예전 목록으로 바꿔치기되면 런처는 그 목록을 쓰지 않아요.</dd>
+        </div>
+        <div>
+          <dt data-t="check_2">파일마다 지문</dt>
+          <dd data-t="check_2_text">게임 파일과 그림의 SHA-256 값이 서명된 목록 안에 적혀 있어요. 받은 파일과 하나라도 다르면 설치하지 않고 지워요.</dd>
+        </div>
+        <div>
+          <dt data-t="check_3">암호화된 연결</dt>
+          <dd data-t="check_3_text">HTTPS로만 받아요. 암호화되지 않은 주소로 넘기려 하면 멈춰요.</dd>
+        </div>
+        <div>
+          <dt data-t="check_4">게임 폴더 안에서만</dt>
+          <dd data-t="check_4_text">압축을 풀 때 게임 폴더 밖을 가리키는 파일과 링크는 받지 않아요. ZEKLO가 만들지 않은 폴더는 덮어쓰거나 지우지 않아요.</dd>
+        </div>
+        <div>
+          <dt data-t="check_5">모으지 않아요</dt>
+          <dd data-t="check_5_text">계정이 없어요. 런처도 이 사이트도 방문 분석이나 사용 기록을 따로 모으지 않고, 쿠키도 쓰지 않아요. 파일을 올려 둔 서버에는 보통의 접속 기록이 남을 수 있어요.</dd>
+        </div>
+      </dl>
+      <p class="key"><span data-t="key_label">서명 공개 열쇠</span> <code data-public-key>4d51a70b31d7a02239ddf6c0256851079f0f54332bce98ba1beef17eff35f1aa</code></p>
+    </div>
+  </section>
+
+  <section class="faq" id="faq" aria-labelledby="faq-title">
+    <div class="in faq-in">
+      <h2 id="faq-title" data-t="faq_title">자주 묻는 것</h2>
+      <details>
+        <summary data-t="q_free">정말 무료인가요?</summary>
+        <p data-t="a_free">네. 게임을 팔지도, 광고를 붙이지도, 후원을 받지도 않아요. 가입할 것도 없어요.</p>
+      </details>
+      <details>
+        <summary data-t="q_mac">맥에서 확인되지 않은 개발자라는 경고가 떠요.</summary>
+        <p data-t="a_mac">아직 애플 개발자 서명을 받지 않아서 그래요. 설치 파일을 한 번 연 다음, 시스템 설정의 개인정보 보호 및 보안에서 아래쪽의 '그래도 열기'를 누르면 됩니다. 받은 파일이 진짜인지 걱정되면 내려받기 칸의 SHA-256 값과 맞춰 보세요. 터미널에서 shasum -a 256 파일이름 으로 볼 수 있어요.</p>
+      </details>
+      <details>
+        <summary data-t="q_windows">윈도우에서도 되나요?</summary>
+        <p data-t="a_windows">윈도우 10과 11용을 준비하고 있어요. 올라오면 내려받기 칸에 바로 생겨요.</p>
+      </details>
+      <details>
+        <summary data-t="q_zip">런처 없이 게임만 받을 수 있나요?</summary>
+        <p data-t="a_zip">네. 게임마다 있는 'zip 파일로 받기'를 누르면 바로 받아요. 다만 업데이트는 직접 다시 받아야 해요.</p>
+      </details>
+      <details>
+        <summary data-t="q_save">게임을 지우면 세이브도 지워지나요?</summary>
+        <p data-t="a_save">아니요. 세이브는 게임 폴더 밖에 따로 있어서, 지웠다가 다시 깔아도 이어서 할 수 있어요.</p>
+      </details>
+      <details>
+        <summary data-t="q_where">게임은 어디에 깔리나요?</summary>
+        <p data-t="a_where">맥은 ~/Library/Application Support/ZEKLO, 윈도우는 %LOCALAPPDATA%\ZEKLO 안에 깔려요. 런처 설정에서 게임 폴더를 바꿀 수 있어요.</p>
+      </details>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="in foot-in">
+    <svg class="foot-logo" viewBox="0 0 496 100" width="96" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" fill-rule="evenodd" d="M0 0H100V38L56 66L100 76V100H0V62L44 34L0 24ZM109 0H193V20L147 31L193 42V58L147 69L193 80V100H109ZM202 0H240L249 34L260 0H298L274 50L298 100H260L249 66L240 100H202ZM307 0H347V66L387 72V100H307ZM396 0H496V100H396ZM432 27L468 50L432 73Z"/></svg>
+    <p data-t="foot_line">만든 게임을 그냥 나눠 줍니다.</p>
+    <p class="foot-small" data-t="foot_privacy">이 사이트는 쿠키와 방문 분석을 쓰지 않아요.</p>
+    <!-- 연락처를 정하면 여기에: <p class="foot-small"><a href="mailto:...">문의</a></p> -->
+  </div>
+</footer>
+</body>
+</html>

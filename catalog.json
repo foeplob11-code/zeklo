@@ -1,0 +1,107 @@
+{
+  "serial": 1797833176,
+  "client": {
+    "version": "0.2.0",
+    "page": "https://foeplob11-code.github.io/zeklo/#download",
+    "files": {
+      "macos": {
+        "version": "0.2.0",
+        "file": "https://github.com/foeplob11-code/zeklo/releases/download/files/ZEKLO-0.2.0.pkg",
+        "size": 10078803,
+        "sha256": "6d0268b36716d15b35dc1924c83df15f76bafc843f1ee1eca8350721a8fbed18"
+      },
+      "windows-x64": {
+        "version": "0.2.0",
+        "file": "https://github.com/foeplob11-code/zeklo/releases/download/files/ZEKLO-Setup-0.2.0.exe",
+        "size": 11745280,
+        "sha256": "5cc2ff34c87cb3163a1104c08452ba75ee3725674f357ec5aa09618d4c9171f5"
+      }
+    }
+  },
+  "games": [
+    {
+      "id": "hekvo",
+      "name": "HEKVO",
+      "kind": "2d",
+      "genre": "액션",
+      "released": "2026-12-20",
+      "controls": "키보드, 게임패드",
+      "art": "art/hekvo-0.2.1.png",
+      "art_sha256": "6497e9c765cb5d184fce8604f3fefdef3973a49dfd3104a1aabcead615ba1774",
+      "about": {
+        "en": "Throw half of yourself, then join it again and cut down everything in between. Six worlds, thirty levels, six bosses.",
+        "ko": "몸을 반으로 나눠 던지고, 다시 합치면서 그 사이에 있는 적을 한 줄로 벱니다. 세계 여섯 곳, 레벨 서른 개, 보스 여섯."
+      },
+      "notes": [
+        {
+          "version": "0.2.1",
+          "date": "2026-12-20",
+          "lines": [
+            "효과음을 짧고 조용한 종이 소리로 모두 바꿨어요.",
+            "음악이 효과음을 덮지 않게 크기를 다시 맞췄어요."
+          ]
+        },
+        {
+          "version": "0.2.0",
+          "date": "2026-12-20",
+          "lines": [
+            "음악 13곡을 새로 만들었어요",
+            "효과음을 모두 바꿨어요"
+          ]
+        },
+        {
+          "version": "0.1.0",
+          "date": "2026-12-20",
+          "lines": [
+            "6개 세계, 30개 레벨",
+            "보스 여섯",
+            "끝없는 방"
+          ]
+        }
+      ],
+      "builds": {
+        "macos": {
+          "version": "0.2.1",
+          "file": "https://github.com/foeplob11-code/zeklo/releases/download/files/hekvo-0.2.1-macos.zip",
+          "size": 47492843,
+          "sha256": "1f5c12ccdba44aa3bedae07732d905727edd354a5ed4af2436fb1844ea4b22d5",
+          "run": "HEKVO.app/Contents/MacOS/hekvo"
+        }
+      }
+    },
+    {
+      "id": "ormelda",
+      "name": "ORMELDA",
+      "kind": "2d",
+      "genre": "스토리",
+      "released": "2026-12-21",
+      "controls": "키보드, 게임패드",
+      "art": "art/ormelda-0.1.0.png",
+      "art_sha256": "42cf198057cd2bc7512870242e6e945fdcc48a095015579b69e47bda628f62c1",
+      "about": {
+        "en": "A messenger who can't read carries a hundred undelivered letters from door to door. They're written in a script that exists only in this game, so everyone learns to read it from scratch. Five endings.",
+        "ko": "글을 못 읽는 전령이, 전하지 못한 편지 백 통을 들고 집집마다 찾아갑니다. 편지는 이 게임에만 있는 글자로 쓰여 있어서, 누구든 처음부터 글자를 배워 가며 읽게 돼요. 결말은 다섯 가지."
+      },
+      "notes": [
+        {
+          "version": "0.1.0",
+          "date": "2026-12-21",
+          "lines": [
+            "편지 백 통을 들고 여섯 곳을 찾아가는 이야기",
+            "글자 서른여섯 개를 풀어 적는 수첩",
+            "한국어와 영어"
+          ]
+        }
+      ],
+      "builds": {
+        "macos": {
+          "version": "0.1.0",
+          "file": "https://github.com/foeplob11-code/zeklo/releases/download/files/ormelda-0.1.0-macos.zip",
+          "size": 45263727,
+          "sha256": "e04f50a03a4ad05261bef8ebe367971ef4608e081b864cfe821ad152a57328cc",
+          "run": "ORMELDA.app/Contents/MacOS/ormelda"
+        }
+      }
+    }
+  ]
+}
